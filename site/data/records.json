@@ -1,5 +1,182 @@
 [
   {
+    "id": "4dc33bff093798ca57ed0210",
+    "fingerprint": "645afa2bf8ae7b2c71148512",
+    "title": "성남금토2 공공주택지구 환경영향평가",
+    "service": "나라장터",
+    "category": "사전규격 · 용역",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-11-30 23:40:31",
+    "publication_date": "2026-11-30",
+    "agency": "한국토지주택공사",
+    "notice_id": "R26BD00309182",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "1402390000",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 1402390000",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00309182",
+      "refNo": "20261130233001"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "1402390000",
+      "bfSpecRgstNo": "R26BD00309182",
+      "prdctClsfcNoNm": "성남금토2 공공주택지구 환경영향평가",
+      "rcptDt": "2026-11-30 23:40:31",
+      "rgstDt": "2026-11-30 23:40:31"
+    },
+    "first_seen": "2026-12-01T10:28:33+09:00",
+    "observed_at": "2026-12-01T10:28:33+09:00",
+    "event_id": "e6dd8d25ae9312f639a9c444",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "4dc33bff093798ca57ed0210",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
+    "id": "3cf6191068942b47e23c07af",
+    "fingerprint": "7ce874bb90d78f00da65e891",
+    "title": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프",
+    "service": "LH 전자조달",
+    "category": "개찰결과",
+    "stage": "개찰결과",
+    "base_stage": "개찰결과",
+    "date": "2026/11/30 13:00",
+    "publication_date": "2026-11-30",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604199",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "131794000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "131793530",
+        "field": "designPrc"
+      },
+      {
+        "label": "예정가격",
+        "value": "132218000",
+        "field": "expectPrc"
+      }
+    ],
+    "amount": "기초금액 131794000 / 설계금액 131793530 / 예정가격 132218000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "A-4BL"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604199",
+      "bidnmKor": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프 ",
+      "designPrc": "131793530 ",
+      "expectPrc": "132218000 ",
+      "fdmtlAmt": "131794000 ",
+      "openDtm": "2026/11/30 13:00 "
+    },
+    "opening_note": "개찰 결과는 최종 낙찰·계약체결을 의미하지 않습니다",
+    "bidder_rows": 3,
+    "first_seen": "2026-12-01T10:28:33+09:00",
+    "observed_at": "2026-12-01T10:28:33+09:00",
+    "event_id": "f5bd6d1825f7aa366e624822",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "3cf6191068942b47e23c07af",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "9682f77480aefd1b621cde4c",
+    "fingerprint": "74c2f506ddd29af41fc16e1d",
+    "title": "성남금토2 공공주택지구 환경영향평가",
+    "service": "LH 전자조달",
+    "category": "발주계획",
+    "stage": "발주계획",
+    "base_stage": "발주계획",
+    "date": "20261130",
+    "publication_date": "2026-11-30",
+    "agency": "선교통환경처",
+    "notice_id": "",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "설계금액",
+        "value": "1402390000",
+        "field": "odrplanDesignAmt"
+      },
+      {
+        "label": "지급자재금액",
+        "value": "0",
+        "field": "odrplanPayrrsAmt"
+      },
+      {
+        "label": "합계금액",
+        "value": "1402390000",
+        "field": "cstrtnSumAmt"
+      }
+    ],
+    "amount": "설계금액 1402390000 / 지급자재금액 0 / 합계금액 1402390000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "aprvlDt": "20261130 ",
+      "bsnsNm": "성남금토2 공공주택지구 환경영향평가 ",
+      "cstrtnSumAmt": "1402390000 ",
+      "odrplanDesignAmt": "1402390000 ",
+      "odrplanPayrrsAmt": "0 ",
+      "orderExpectMonth": "12 ",
+      "orderExpectYr": "2026 "
+    },
+    "source_identity": "9682f77480aefd1b621cde4c",
+    "first_seen": "2026-12-01T10:28:33+09:00",
+    "observed_at": "2026-12-01T10:28:33+09:00",
+    "event_id": "7fe8428df20ab1c09b5b6ed0",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "9682f77480aefd1b621cde4c",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "1d1e270fd6ba64104064df70",
     "fingerprint": "3a6ec61893bb10b1334c8bc7",
     "title": "(혁신제품 또는 우수조달공동상표)성남금토 A-4BL 아파트 건설공사 2공구-빌딩자동제어장치",

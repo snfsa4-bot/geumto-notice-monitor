@@ -46,9 +46,168 @@
     "1d1e270fd6ba64104064df70": "3a6ec61893bb10b1334c8bc7",
     "668f329a50e5c4f46565a43a": "98dfc1bdbf515f6b22a852e3",
     "676fc68e0af362ebcecd9702": "fafd26dd52a7e41952835e1b",
-    "a42a9713f7ec7d42e72cc0bd": "42c3b13f30f6f7340c09ece3"
+    "a42a9713f7ec7d42e72cc0bd": "42c3b13f30f6f7340c09ece3",
+    "4dc33bff093798ca57ed0210": "645afa2bf8ae7b2c71148512",
+    "3cf6191068942b47e23c07af": "7ce874bb90d78f00da65e891",
+    "9682f77480aefd1b621cde4c": "74c2f506ddd29af41fc16e1d"
   },
   "records": [
+    {
+      "id": "4dc33bff093798ca57ed0210",
+      "fingerprint": "645afa2bf8ae7b2c71148512",
+      "title": "성남금토2 공공주택지구 환경영향평가",
+      "service": "나라장터",
+      "category": "사전규격 · 용역",
+      "stage": "사전규격",
+      "base_stage": "사전규격",
+      "date": "2026-11-30 23:40:31",
+      "publication_date": "2026-11-30",
+      "agency": "한국토지주택공사",
+      "notice_id": "R26BD00309182",
+      "sequence": "",
+      "amounts": [
+        {
+          "label": "배정예산",
+          "value": "1402390000",
+          "field": "asignBdgtAmt"
+        }
+      ],
+      "amount": "배정예산 1402390000",
+      "url": "https://www.g2b.go.kr/",
+      "source_detail_verified": false,
+      "areas": [
+        "금토2"
+      ],
+      "references": {
+        "bfSpecRgstNo": "R26BD00309182",
+        "refNo": "20261130233001"
+      },
+      "vendor": "",
+      "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+      "source_fields": {
+        "asignBdgtAmt": "1402390000",
+        "bfSpecRgstNo": "R26BD00309182",
+        "prdctClsfcNoNm": "성남금토2 공공주택지구 환경영향평가",
+        "rcptDt": "2026-11-30 23:40:31",
+        "rgstDt": "2026-11-30 23:40:31"
+      },
+      "first_seen": "2026-12-01T10:28:33+09:00",
+      "observed_at": "2026-12-01T10:28:33+09:00",
+      "event_id": "e6dd8d25ae9312f639a9c444",
+      "historical_import": false,
+      "change_type": "신규"
+    },
+    {
+      "id": "3cf6191068942b47e23c07af",
+      "fingerprint": "7ce874bb90d78f00da65e891",
+      "title": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프",
+      "service": "LH 전자조달",
+      "category": "개찰결과",
+      "stage": "개찰결과",
+      "base_stage": "개찰결과",
+      "date": "2026/11/30 13:00",
+      "publication_date": "2026-11-30",
+      "agency": "한국토지주택공사",
+      "notice_id": "2604199",
+      "sequence": "00",
+      "amounts": [
+        {
+          "label": "기초금액",
+          "value": "131794000",
+          "field": "fdmtlAmt"
+        },
+        {
+          "label": "설계금액",
+          "value": "131793530",
+          "field": "designPrc"
+        },
+        {
+          "label": "예정가격",
+          "value": "132218000",
+          "field": "expectPrc"
+        }
+      ],
+      "amount": "기초금액 131794000 / 설계금액 131793530 / 예정가격 132218000",
+      "url": "https://ebid.lh.or.kr/",
+      "source_detail_verified": false,
+      "areas": [
+        "A-4BL"
+      ],
+      "references": {},
+      "vendor": "",
+      "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+      "source_fields": {
+        "bidDegree": "00",
+        "bidNum": "2604199",
+        "bidnmKor": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프 ",
+        "designPrc": "131793530 ",
+        "expectPrc": "132218000 ",
+        "fdmtlAmt": "131794000 ",
+        "openDtm": "2026/11/30 13:00 "
+      },
+      "opening_note": "개찰 결과는 최종 낙찰·계약체결을 의미하지 않습니다",
+      "bidder_rows": 3,
+      "first_seen": "2026-12-01T10:28:33+09:00",
+      "observed_at": "2026-12-01T10:28:33+09:00",
+      "event_id": "f5bd6d1825f7aa366e624822",
+      "historical_import": false,
+      "change_type": "신규"
+    },
+    {
+      "id": "9682f77480aefd1b621cde4c",
+      "fingerprint": "74c2f506ddd29af41fc16e1d",
+      "title": "성남금토2 공공주택지구 환경영향평가",
+      "service": "LH 전자조달",
+      "category": "발주계획",
+      "stage": "발주계획",
+      "base_stage": "발주계획",
+      "date": "20261130",
+      "publication_date": "2026-11-30",
+      "agency": "선교통환경처",
+      "notice_id": "",
+      "sequence": "",
+      "amounts": [
+        {
+          "label": "설계금액",
+          "value": "1402390000",
+          "field": "odrplanDesignAmt"
+        },
+        {
+          "label": "지급자재금액",
+          "value": "0",
+          "field": "odrplanPayrrsAmt"
+        },
+        {
+          "label": "합계금액",
+          "value": "1402390000",
+          "field": "cstrtnSumAmt"
+        }
+      ],
+      "amount": "설계금액 1402390000 / 지급자재금액 0 / 합계금액 1402390000",
+      "url": "https://ebid.lh.or.kr/",
+      "source_detail_verified": false,
+      "areas": [
+        "금토2"
+      ],
+      "references": {},
+      "vendor": "",
+      "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+      "source_fields": {
+        "aprvlDt": "20261130 ",
+        "bsnsNm": "성남금토2 공공주택지구 환경영향평가 ",
+        "cstrtnSumAmt": "1402390000 ",
+        "odrplanDesignAmt": "1402390000 ",
+        "odrplanPayrrsAmt": "0 ",
+        "orderExpectMonth": "12 ",
+        "orderExpectYr": "2026 "
+      },
+      "source_identity": "9682f77480aefd1b621cde4c",
+      "first_seen": "2026-12-01T10:28:33+09:00",
+      "observed_at": "2026-12-01T10:28:33+09:00",
+      "event_id": "7fe8428df20ab1c09b5b6ed0",
+      "historical_import": false,
+      "change_type": "신규"
+    },
     {
       "id": "1d1e270fd6ba64104064df70",
       "fingerprint": "3a6ec61893bb10b1334c8bc7",
@@ -2776,6 +2935,341 @@
     }
   ],
   "runs": [
+    {
+      "date": "2026-12-01",
+      "started_at": "2026-12-01T10:28:33+09:00",
+      "checked_at": "2026-12-01T10:31:26+09:00",
+      "lookback_days": 3,
+      "query_from": "2026-11-28T09:58:44+09:00",
+      "query_to": "2026-12-01T10:28:33.420208+09:00",
+      "backfill": false,
+      "statuses": [
+        {
+          "dataset": "15129394",
+          "service": "나라장터",
+          "category": "입찰공고 · 물품",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:34+09:00"
+        },
+        {
+          "dataset": "15129394",
+          "service": "나라장터",
+          "category": "입찰공고 · 공사",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:34+09:00"
+        },
+        {
+          "dataset": "15129394",
+          "service": "나라장터",
+          "category": "입찰공고 · 용역",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:34+09:00"
+        },
+        {
+          "dataset": "15129437",
+          "service": "나라장터",
+          "category": "사전규격 · 물품",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:35+09:00"
+        },
+        {
+          "dataset": "15129437",
+          "service": "나라장터",
+          "category": "사전규격 · 공사",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:35+09:00"
+        },
+        {
+          "dataset": "15129437",
+          "service": "나라장터",
+          "category": "사전규격 · 용역",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 1행 / 기간·지역 일치 1건 / 추가·변경 1건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 1,
+          "matched_count": 1,
+          "checked_at": "2026-12-01T10:28:35+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "개찰결과 · 물품",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:36+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "개찰결과 · 공사",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:36+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "개찰결과 · 용역",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:36+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "낙찰결과 · 물품",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:36+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "낙찰결과 · 공사",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:37+09:00"
+        },
+        {
+          "dataset": "15129397",
+          "service": "나라장터",
+          "category": "낙찰결과 · 용역",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:37+09:00"
+        },
+        {
+          "dataset": "15129427",
+          "service": "나라장터",
+          "category": "계약 · 물품",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:40+09:00"
+        },
+        {
+          "dataset": "15129427",
+          "service": "나라장터",
+          "category": "계약 · 공사",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:40+09:00"
+        },
+        {
+          "dataset": "15129427",
+          "service": "나라장터",
+          "category": "계약 · 용역",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 0행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 0,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:40+09:00"
+        },
+        {
+          "dataset": "15159012",
+          "service": "LH 전자조달",
+          "category": "입찰공고",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 13행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 13,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:43+09:00"
+        },
+        {
+          "dataset": "15159014",
+          "service": "LH 전자조달",
+          "category": "개찰결과",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 1662행 / 기간·지역 일치 1건 / 추가·변경 1건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 1662,
+          "matched_count": 1,
+          "checked_at": "2026-12-01T10:28:51+09:00"
+        },
+        {
+          "dataset": "15159010",
+          "service": "LH 전자조달",
+          "category": "계약",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 16행 / 기간·지역 일치 0건 / 추가·변경 0건",
+          "query_from": "2026-11-28T09:58:44+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 16,
+          "matched_count": 0,
+          "checked_at": "2026-12-01T10:28:52+09:00"
+        },
+        {
+          "dataset": "15159013",
+          "service": "LH 전자조달",
+          "category": "발주계획",
+          "status": "성공",
+          "code": "ok",
+          "detail": "기간분할 1회 / 원자료 829행 / 기간·지역 일치 10건 / 추가·변경 1건",
+          "query_from": "2026-10-01T00:00:00+09:00",
+          "query_to": "2026-12-01T10:28:33.420208+09:00",
+          "raw_count": 829,
+          "matched_count": 10,
+          "checked_at": "2026-12-01T10:29:02+09:00"
+        },
+        {
+          "dataset": "partner",
+          "service": "LH 기술혁신파트너몰",
+          "category": "공모·심의 계획",
+          "status": "성공",
+          "code": "ok",
+          "detail": "공개 목록 3건 확인 / 시작일 이전 3건 제외 / 기간·지역 일치 0건",
+          "matched_count": 0,
+          "scanned_count": 3,
+          "excluded_before_start": 3,
+          "checked_at": "2026-12-01T10:29:04+09:00"
+        },
+        {
+          "dataset": "partner",
+          "service": "LH 기술혁신파트너몰",
+          "category": "선정심의 결과",
+          "status": "성공",
+          "code": "ok",
+          "detail": "공개 목록 6건 확인 / 시작일 이전 6건 제외 / 기간·지역 일치 0건",
+          "matched_count": 0,
+          "scanned_count": 6,
+          "excluded_before_start": 6,
+          "checked_at": "2026-12-01T10:29:04+09:00"
+        },
+        {
+          "dataset": "partner",
+          "service": "LH 기술혁신파트너몰",
+          "category": "특정공법·자재 반영현황",
+          "status": "성공",
+          "code": "ok",
+          "detail": "공개 목록 0건 확인 / 시작일 이전 0건 제외 / 기간·지역 일치 0건",
+          "matched_count": 0,
+          "scanned_count": 0,
+          "excluded_before_start": 0,
+          "checked_at": "2026-12-01T10:29:05+09:00"
+        },
+        {
+          "dataset": "partner",
+          "service": "LH 기술혁신파트너몰",
+          "category": "공지사항",
+          "status": "성공",
+          "code": "ok",
+          "detail": "공개 목록 10건 확인 / 시작일 이전 10건 제외 / 기간·지역 일치 0건",
+          "matched_count": 0,
+          "scanned_count": 10,
+          "excluded_before_start": 10,
+          "checked_at": "2026-12-01T10:29:05+09:00"
+        },
+        {
+          "dataset": "partner",
+          "service": "LH 기술혁신파트너몰",
+          "category": "심의위원 선정결과",
+          "status": "성공",
+          "code": "ok",
+          "detail": "공개 목록 40건 확인 / 시작일 이전 16건 제외 / 기간·지역 일치 0건",
+          "matched_count": 0,
+          "scanned_count": 40,
+          "excluded_before_start": 16,
+          "checked_at": "2026-12-01T10:31:26+09:00"
+        }
+      ],
+      "new_ids": [
+        "4dc33bff093798ca57ed0210",
+        "3cf6191068942b47e23c07af",
+        "9682f77480aefd1b621cde4c"
+      ],
+      "new_event_ids": [
+        "e6dd8d25ae9312f639a9c444",
+        "f5bd6d1825f7aa366e624822",
+        "7fe8428df20ab1c09b5b6ed0"
+      ],
+      "successful_sources": 24,
+      "total_sources": 24,
+      "new_count": 3,
+      "historical_count": 0,
+      "complete": true,
+      "successful_services": 9,
+      "total_services": 9
+    },
     {
       "date": "2026-11-30",
       "started_at": "2026-11-30T10:03:02+09:00",
