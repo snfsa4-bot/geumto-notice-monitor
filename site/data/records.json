@@ -1,5 +1,57 @@
 [
   {
+    "id": "c9459b9e31f6d5e47fb2c37e",
+    "fingerprint": "4dd0877befd49c80b85b99bd",
+    "title": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
+    "service": "나라장터",
+    "category": "사전규격 · 물품",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-12-01 14:24:53",
+    "publication_date": "2026-12-01",
+    "agency": "조달청 서울지방조달청",
+    "notice_id": "R26BD00309526",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "379020490",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 379020490",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "A-4BL"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00309526",
+      "refNo": "경기남부주택품질3팀-4631호"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "379020490",
+      "bfSpecRgstNo": "R26BD00309526",
+      "prdctClsfcNoNm": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
+      "rcptDt": "2026-12-01 14:24:53",
+      "rgstDt": "2026-12-01 14:24:51"
+    },
+    "first_seen": "2026-12-02T10:50:16+09:00",
+    "observed_at": "2026-12-02T10:50:16+09:00",
+    "event_id": "cdbf63fdd4b66ecc4a6266ca",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "c9459b9e31f6d5e47fb2c37e",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
     "id": "4dc33bff093798ca57ed0210",
     "fingerprint": "645afa2bf8ae7b2c71148512",
     "title": "성남금토2 공공주택지구 환경영향평가",
