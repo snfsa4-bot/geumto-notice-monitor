@@ -1,5 +1,63 @@
 [
   {
+    "id": "57a4a3620b375a782f461c9c",
+    "fingerprint": "164dc2d448d3e2bcfc102f44",
+    "title": "금토동 건축유산 부재보관창고 이전 설치 공사",
+    "service": "나라장터",
+    "category": "계약 · 공사",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "2026-12-04",
+    "publication_date": "2026-12-04",
+    "agency": "경기도 성남시",
+    "notice_id": "R26TE20553709",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "총계약금액",
+        "value": "36189000",
+        "field": "totCntrctAmt"
+      },
+      {
+        "label": "금차계약금액",
+        "value": "36189000",
+        "field": "thtmCntrctAmt"
+      }
+    ],
+    "amount": "총계약금액 36189000 / 금차계약금액 36189000",
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02500427&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+    "source_detail_verified": true,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {
+      "ntceNo": "R26BK01851907",
+      "cntrctRefNo": "R26TA0250042700"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "cnstwkNm": "금토동 건축유산 부재보관창고 이전 설치 공사",
+      "cntrctCnclsDate": "2026-12-04",
+      "rgstDt": "2026-12-04 10:02:42",
+      "thtmCntrctAmt": "36189000",
+      "totCntrctAmt": "36189000",
+      "untyCntrctNo": "R26TE20553709"
+    },
+    "first_seen": "2026-12-04T11:06:34+09:00",
+    "observed_at": "2026-12-04T11:06:34+09:00",
+    "event_id": "0749518b1c1a268aa84e9604",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "57a4a3620b375a782f461c9c",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02500427&ctrtChgOrd=00&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+      }
+    ]
+  },
+  {
     "id": "c9459b9e31f6d5e47fb2c37e",
     "fingerprint": "4dd0877befd49c80b85b99bd",
     "title": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
