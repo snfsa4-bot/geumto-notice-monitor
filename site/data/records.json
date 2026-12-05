@@ -1,5 +1,124 @@
 [
   {
+    "id": "8b285d9b76a22f4ddb0261ed",
+    "fingerprint": "a72ea1f81ab5be0fdcdc93ed",
+    "title": "성남금토지구 건축유산 이전 및 복원사업 설계용역",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "20261204",
+    "publication_date": "2026-12-04",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604323",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "134882000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "134882000",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 134882000 / 설계금액 134882000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604323",
+      "bidnmKor": "성남금토지구 건축유산 이전 및 복원사업 설계용역 ",
+      "designPrc": "134882000 ",
+      "fdmtlAmt": "134882000 ",
+      "openDtm": "2026/12/14 11:00 ",
+      "tndrbidRegDt": "20261204 "
+    },
+    "first_seen": "2026-12-05T10:13:03+09:00",
+    "observed_at": "2026-12-05T10:13:03+09:00",
+    "event_id": "694bf4c60d9a1f66676301e1",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "8b285d9b76a22f4ddb0261ed",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "cb9d307ee2ca7c175076bebd",
+    "fingerprint": "2e54d3c9b2671f6dbf8f1b62",
+    "title": "(혁신제품 또는 우수조달공동상표)성남금토 A-4BL 아파트 건설공사 2공구-빌딩자동제어장치",
+    "service": "LH 전자조달",
+    "category": "개찰결과",
+    "stage": "개찰결과",
+    "base_stage": "개찰결과",
+    "date": "2026/12/04 11:00",
+    "publication_date": "2026-12-04",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604240",
+    "sequence": "01",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "109539000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "109539000",
+        "field": "designPrc"
+      },
+      {
+        "label": "예정가격",
+        "value": "109024000",
+        "field": "expectPrc"
+      }
+    ],
+    "amount": "기초금액 109539000 / 설계금액 109539000 / 예정가격 109024000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "A-4BL"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "01",
+      "bidNum": "2604240",
+      "bidnmKor": "(혁신제품 또는 우수조달공동상표)성남금토 A-4BL 아파트 건설공사 2공구-빌딩자동제어장치 ",
+      "designPrc": "109539000 ",
+      "expectPrc": "109024000 ",
+      "fdmtlAmt": "109539000 ",
+      "openDtm": "2026/12/04 11:00 "
+    },
+    "opening_note": "개찰 결과는 최종 낙찰·계약체결을 의미하지 않습니다",
+    "bidder_rows": 18,
+    "first_seen": "2026-12-05T10:13:03+09:00",
+    "observed_at": "2026-12-05T10:13:03+09:00",
+    "event_id": "bbd478dabdcea54537de3605",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "cb9d307ee2ca7c175076bebd",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "57a4a3620b375a782f461c9c",
     "fingerprint": "164dc2d448d3e2bcfc102f44",
     "title": "금토동 건축유산 부재보관창고 이전 설치 공사",
