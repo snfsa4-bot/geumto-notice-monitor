@@ -1,5 +1,180 @@
 [
   {
+    "id": "d6a37edb7897c394656fd58b",
+    "fingerprint": "e6c9fd7233f9771d019281f5",
+    "title": "성남금토 지구외 기반시설 설치공사 지급자재(유지관리형 방음판)",
+    "service": "나라장터",
+    "category": "입찰공고 · 물품",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "2026-12-08 14:00:03",
+    "publication_date": "2026-12-08",
+    "agency": "조달청 인천지방조달청",
+    "notice_id": "R26BK01848649",
+    "sequence": "001",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "647536820",
+        "field": "asignBdgtAmt"
+      },
+      {
+        "label": "추정가격",
+        "value": "583950000",
+        "field": "presmptPrce"
+      }
+    ],
+    "amount": "배정예산 647536820 / 추정가격 583950000",
+    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848649&bidPbancOrd=001",
+    "source_detail_verified": true,
+    "areas": [
+      "기반시설"
+    ],
+    "references": {
+      "bidNtceNo": "R26BK01848649",
+      "bfSpecRgstNo": "R26BD00290720"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "647536820",
+      "bfSpecRgstNo": "R26BD00290720",
+      "bidNtceDt": "2026-12-08 14:00:03",
+      "bidNtceNm": "성남금토 지구외 기반시설 설치공사 지급자재(유지관리형 방음판)",
+      "bidNtceNo": "R26BK01848649",
+      "bidNtceOrd": "001",
+      "opengDt": "2026-12-08 13:00:00",
+      "presmptPrce": "583950000",
+      "rgstDt": "2026-12-08 14:00:03"
+    },
+    "first_seen": "2026-12-09T10:12:14+09:00",
+    "observed_at": "2026-12-09T10:12:14+09:00",
+    "event_id": "d0b8ac094cff0d628b4409dc",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "d6a37edb7897c394656fd58b",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848649&bidPbancOrd=001"
+      }
+    ]
+  },
+  {
+    "id": "3523d91c729de73c4271e505",
+    "fingerprint": "58991b51f48cf0b094ccc827",
+    "title": "성남금토 조성공사-버스승강장",
+    "service": "나라장터",
+    "category": "사전규격 · 물품",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-12-08 23:40:54",
+    "publication_date": "2026-12-08",
+    "agency": "한국토지주택공사",
+    "notice_id": "R26BD00313756",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "247577700",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 247577700",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00313756",
+      "refNo": "20261208233001"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "247577700",
+      "bfSpecRgstNo": "R26BD00313756",
+      "prdctClsfcNoNm": "성남금토 조성공사-버스승강장",
+      "rcptDt": "2026-12-08 23:40:54",
+      "rgstDt": "2026-12-08 23:40:54"
+    },
+    "first_seen": "2026-12-09T10:12:14+09:00",
+    "observed_at": "2026-12-09T10:12:14+09:00",
+    "event_id": "cad249dd232a4dfe40567272",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "3523d91c729de73c4271e505",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
+    "id": "8f3e8722b59b223cdeced25b",
+    "fingerprint": "99b1acd5b5d594cb6e800d6b",
+    "title": "성남금토 조성공사-버스승강장",
+    "service": "LH 전자조달",
+    "category": "발주계획",
+    "stage": "발주계획",
+    "base_stage": "발주계획",
+    "date": "20261208",
+    "publication_date": "2026-12-08",
+    "agency": "경기남부지역본부",
+    "notice_id": "",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "설계금액",
+        "value": "247577700",
+        "field": "odrplanDesignAmt"
+      },
+      {
+        "label": "지급자재금액",
+        "value": "0",
+        "field": "odrplanPayrrsAmt"
+      },
+      {
+        "label": "합계금액",
+        "value": "0",
+        "field": "cstrtnSumAmt"
+      }
+    ],
+    "amount": "설계금액 247577700 / 지급자재금액 0 / 합계금액 0",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "aprvlDt": "20261208 ",
+      "bsnsNm": "성남금토 조성공사-버스승강장 ",
+      "cstrtnSumAmt": "0 ",
+      "odrplanDesignAmt": "247577700 ",
+      "odrplanPayrrsAmt": "0 ",
+      "orderExpectMonth": "12 ",
+      "orderExpectYr": "2026 "
+    },
+    "source_identity": "8f3e8722b59b223cdeced25b",
+    "first_seen": "2026-12-09T10:12:14+09:00",
+    "observed_at": "2026-12-09T10:12:14+09:00",
+    "event_id": "ed324a5de6bce77fac881b1f",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "8f3e8722b59b223cdeced25b",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "8b285d9b76a22f4ddb0261ed",
     "fingerprint": "a72ea1f81ab5be0fdcdc93ed",
     "title": "성남금토지구 건축유산 이전 및 복원사업 설계용역",
