@@ -1,5 +1,53 @@
 [
   {
+    "id": "444412b00cb0b5a8a0420ff6",
+    "fingerprint": "5307aeaa086b262c45a12a5f",
+    "title": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프",
+    "service": "LH 전자조달",
+    "category": "계약",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "20261209",
+    "publication_date": "2026-12-09",
+    "agency": "경기남부 사업관리처 조달계약팀",
+    "notice_id": "2604199",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "계약금액",
+        "value": "130580000",
+        "field": "ctrctAmt"
+      }
+    ],
+    "amount": "계약금액 130580000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "A-4BL"
+    ],
+    "references": {},
+    "vendor": "주식회사 한국펌프앤시스템즈",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidNum": "2604199",
+      "ctrctAmt": "130580000 ",
+      "ctrctCntrctgDt": "20261209 ",
+      "ctrctNm": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프 "
+    },
+    "first_seen": "2026-12-10T10:28:06+09:00",
+    "observed_at": "2026-12-10T10:28:06+09:00",
+    "event_id": "240e33b88c0a3d948cec4b49",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "444412b00cb0b5a8a0420ff6",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "d6a37edb7897c394656fd58b",
     "fingerprint": "e6c9fd7233f9771d019281f5",
     "title": "성남금토 지구외 기반시설 설치공사 지급자재(유지관리형 방음판)",
