@@ -1,5 +1,57 @@
 [
   {
+    "id": "a75a64245dfade56641341aa",
+    "fingerprint": "cc8cfa3bf1e21cef9b5c53ee",
+    "title": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
+    "service": "나라장터",
+    "category": "사전규격 · 물품",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-12-14 15:01:45",
+    "publication_date": "2026-12-14",
+    "agency": "조달청 서울지방조달청",
+    "notice_id": "R26BD00315797",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "253071490",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 253071490",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "기반시설"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00315797",
+      "refNo": "경기남부단지사업2팀-4939 / 20261016"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "253071490",
+      "bfSpecRgstNo": "R26BD00315797",
+      "prdctClsfcNoNm": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
+      "rcptDt": "2026-12-14 15:01:45",
+      "rgstDt": "2026-12-14 15:01:43"
+    },
+    "first_seen": "2026-12-14T22:18:55+09:00",
+    "observed_at": "2026-12-14T22:18:55+09:00",
+    "event_id": "8fbf489f91e3ec1aba3a2c4a",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "a75a64245dfade56641341aa",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
     "id": "444412b00cb0b5a8a0420ff6",
     "fingerprint": "5307aeaa086b262c45a12a5f",
     "title": "(기술개발제품 시범구매)성남금토 A-4BL 아파트 건설공사 2공구-수중펌프",
