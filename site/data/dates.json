@@ -1,7 +1,17 @@
 [
   {
-    "date": "2026-12-14",
+    "date": "2026-12-16",
     "count": 1,
+    "url": "history/2026-12-16.html"
+  },
+  {
+    "date": "2026-12-15",
+    "count": 1,
+    "url": "history/2026-12-15.html"
+  },
+  {
+    "date": "2026-12-14",
+    "count": 2,
     "url": "history/2026-12-14.html"
   },
   {

@@ -1,5 +1,172 @@
 [
   {
+    "id": "765bfdcb042d5ab6572d4358",
+    "fingerprint": "9816b1cc20b79e8eb47e5b52",
+    "title": "성남금토 조성공사-버스승강장",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "20261216",
+    "publication_date": "2026-12-16",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604607",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "247578000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "247577700",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 247578000 / 설계금액 247577700",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604607",
+      "bidnmKor": "성남금토 조성공사-버스승강장 ",
+      "designPrc": "247577700 ",
+      "fdmtlAmt": "247578000 ",
+      "openDtm": "2026/12/23 11:00 ",
+      "tndrbidRegDt": "20261216 "
+    },
+    "first_seen": "2026-12-16T20:27:15+09:00",
+    "observed_at": "2026-12-16T20:27:15+09:00",
+    "event_id": "4fd32e33f7a31bf01186bb6e",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "765bfdcb042d5ab6572d4358",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "3c3f6e089af2bc1579fbe67a",
+    "fingerprint": "cba56b6f3728c60242387850",
+    "title": "성남금토지구 건축유산 이전 및 복원사업 설계용역",
+    "service": "LH 전자조달",
+    "category": "개찰결과",
+    "stage": "개찰결과",
+    "base_stage": "개찰결과",
+    "date": "2026/12/14 11:00",
+    "publication_date": "2026-12-14",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604323",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "134882000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "134882000",
+        "field": "designPrc"
+      },
+      {
+        "label": "예정가격",
+        "value": "134061000",
+        "field": "expectPrc"
+      }
+    ],
+    "amount": "기초금액 134882000 / 설계금액 134882000 / 예정가격 134061000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604323",
+      "bidnmKor": "성남금토지구 건축유산 이전 및 복원사업 설계용역 ",
+      "designPrc": "134882000 ",
+      "expectPrc": "134061000 ",
+      "fdmtlAmt": "134882000 ",
+      "openDtm": "2026/12/14 11:00 "
+    },
+    "opening_note": "개찰 결과는 최종 낙찰·계약체결을 의미하지 않습니다",
+    "bidder_rows": 6,
+    "first_seen": "2026-12-16T20:27:15+09:00",
+    "observed_at": "2026-12-16T20:27:15+09:00",
+    "event_id": "f2e43df04c6cc8febbe4b721",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "3c3f6e089af2bc1579fbe67a",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "a186db554f1460042aef542d",
+    "fingerprint": "f6f7ca715abeed2df17f7245",
+    "title": "2026년 신규입주단지 관리사무소 공기구,비품 구매(성남금토 A2BL(국민,영구))",
+    "service": "LH 전자조달",
+    "category": "계약",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "20261215",
+    "publication_date": "2026-12-15",
+    "agency": "경기남부 주거복지사업처 주택관리팀",
+    "notice_id": "2604156",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "계약금액",
+        "value": "25629407",
+        "field": "ctrctAmt"
+      }
+    ],
+    "amount": "계약금액 25629407",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "관고동",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidNum": "2604156",
+      "ctrctAmt": "25629407 ",
+      "ctrctCntrctgDt": "20261215 ",
+      "ctrctNm": "2026년 신규입주단지 관리사무소 공기구,비품 구매(성남금토 A2BL(국민,영구)) "
+    },
+    "first_seen": "2026-12-16T20:27:15+09:00",
+    "observed_at": "2026-12-16T20:27:15+09:00",
+    "event_id": "1d0a1a255fe55f3b7125ca7b",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "a186db554f1460042aef542d",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "a75a64245dfade56641341aa",
     "fingerprint": "cc8cfa3bf1e21cef9b5c53ee",
     "title": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
