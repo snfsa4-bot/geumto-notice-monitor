@@ -1,5 +1,175 @@
 [
   {
+    "id": "6465de3c0bd8d205a6a9f5a5",
+    "fingerprint": "65c390f65f69b077086a5cb4",
+    "title": "성남금토2 공공주택지구 재해영향평가 용역",
+    "service": "나라장터",
+    "category": "사전규격 · 용역",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-12-16 23:40:51",
+    "publication_date": "2026-12-16",
+    "agency": "한국토지주택공사",
+    "notice_id": "R26BD00317009",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "415140000",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 415140000",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00317009",
+      "refNo": "20261216233001"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "415140000",
+      "bfSpecRgstNo": "R26BD00317009",
+      "prdctClsfcNoNm": "성남금토2 공공주택지구 재해영향평가 용역",
+      "rcptDt": "2026-12-16 23:40:51",
+      "rgstDt": "2026-12-16 23:40:51"
+    },
+    "first_seen": "2026-12-17T14:16:00+09:00",
+    "observed_at": "2026-12-17T14:16:00+09:00",
+    "event_id": "2757f0150b5e28dde1e7a7b3",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "6465de3c0bd8d205a6a9f5a5",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
+    "id": "23ed54a3575d3c607be27e22",
+    "fingerprint": "12bd42ce5f8e7230c6640a37",
+    "title": "성남금토2 공공주택지구 환경영향평가",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "20261217",
+    "publication_date": "2026-12-17",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604627",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "1402390000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "1402390000",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 1402390000 / 설계금액 1402390000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604627",
+      "bidnmKor": "성남금토2 공공주택지구 환경영향평가 ",
+      "designPrc": "1402390000 ",
+      "fdmtlAmt": "1402390000 ",
+      "openDtm": "2027/02/15 11:00 ",
+      "tndrbidRegDt": "20261217 "
+    },
+    "first_seen": "2026-12-17T14:16:00+09:00",
+    "observed_at": "2026-12-17T14:16:00+09:00",
+    "event_id": "e0349076834e4390f3d17f47",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "23ed54a3575d3c607be27e22",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "c0d31b807d7a54acd1da8ef3",
+    "fingerprint": "12f81852d503a8ba3037c77f",
+    "title": "성남금토2 공공주택지구 재해영향평가 용역",
+    "service": "LH 전자조달",
+    "category": "발주계획",
+    "stage": "발주계획",
+    "base_stage": "발주계획",
+    "date": "20261216",
+    "publication_date": "2026-12-16",
+    "agency": "선교통환경처",
+    "notice_id": "",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "설계금액",
+        "value": "415140000",
+        "field": "odrplanDesignAmt"
+      },
+      {
+        "label": "지급자재금액",
+        "value": "0",
+        "field": "odrplanPayrrsAmt"
+      },
+      {
+        "label": "합계금액",
+        "value": "415140000",
+        "field": "cstrtnSumAmt"
+      }
+    ],
+    "amount": "설계금액 415140000 / 지급자재금액 0 / 합계금액 415140000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "aprvlDt": "20261216 ",
+      "bsnsNm": "성남금토2 공공주택지구 재해영향평가 용역 ",
+      "cstrtnSumAmt": "415140000 ",
+      "odrplanDesignAmt": "415140000 ",
+      "odrplanPayrrsAmt": "0 ",
+      "orderExpectMonth": "12 ",
+      "orderExpectYr": "2026 "
+    },
+    "source_identity": "c0d31b807d7a54acd1da8ef3",
+    "first_seen": "2026-12-17T14:16:00+09:00",
+    "observed_at": "2026-12-17T14:16:00+09:00",
+    "event_id": "a425f94e1ae03308bbd823fd",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "c0d31b807d7a54acd1da8ef3",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "765bfdcb042d5ab6572d4358",
     "fingerprint": "9816b1cc20b79e8eb47e5b52",
     "title": "성남금토 조성공사-버스승강장",
