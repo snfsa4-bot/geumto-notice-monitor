@@ -1,5 +1,53 @@
 [
   {
+    "id": "3033052ef7edeedaff406372",
+    "fingerprint": "596dfeb4cc53fa0fec8ed73e",
+    "title": "성남금토 A2BL 아파트(국민·영구임대) 위탁관리용역(신규입주)",
+    "service": "LH 전자조달",
+    "category": "계약",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "20261217",
+    "publication_date": "2026-12-17",
+    "agency": "경기남부 주거복지사업처 주택관리팀",
+    "notice_id": "2604064",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "계약금액",
+        "value": "16678279",
+        "field": "ctrctAmt"
+      }
+    ],
+    "amount": "계약금액 16678279",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "(주)진흥관리",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidNum": "2604064",
+      "ctrctAmt": "16678279 ",
+      "ctrctCntrctgDt": "20261217 ",
+      "ctrctNm": "성남금토 A2BL 아파트(국민·영구임대) 위탁관리용역(신규입주) "
+    },
+    "first_seen": "2026-12-18T13:42:21+09:00",
+    "observed_at": "2026-12-18T13:42:21+09:00",
+    "event_id": "f491a4e02d0f47f5ef84e608",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "3033052ef7edeedaff406372",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "6465de3c0bd8d205a6a9f5a5",
     "fingerprint": "65c390f65f69b077086a5cb4",
     "title": "성남금토2 공공주택지구 재해영향평가 용역",
