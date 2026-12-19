@@ -1,5 +1,169 @@
 [
   {
+    "id": "eee7d76d6d4d46653ba57920",
+    "fingerprint": "b5b24a1f41c7b65356d8a760",
+    "title": "성남금토2 공공주택지구 교통영향평가 용역",
+    "service": "나라장터",
+    "category": "사전규격 · 용역",
+    "stage": "사전규격",
+    "base_stage": "사전규격",
+    "date": "2026-12-18 23:40:31",
+    "publication_date": "2026-12-18",
+    "agency": "한국토지주택공사",
+    "notice_id": "R26BD00317973",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "602309000",
+        "field": "asignBdgtAmt"
+      }
+    ],
+    "amount": "배정예산 602309000",
+    "url": "https://www.g2b.go.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {
+      "bfSpecRgstNo": "R26BD00317973",
+      "refNo": "20261218233000"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "602309000",
+      "bfSpecRgstNo": "R26BD00317973",
+      "prdctClsfcNoNm": "성남금토2 공공주택지구 교통영향평가 용역",
+      "rcptDt": "2026-12-18 23:40:31",
+      "rgstDt": "2026-12-18 23:40:31"
+    },
+    "first_seen": "2026-12-19T13:34:45+09:00",
+    "observed_at": "2026-12-19T13:34:45+09:00",
+    "event_id": "ee1d1fb8c541dc2daef60599",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "eee7d76d6d4d46653ba57920",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/"
+      }
+    ]
+  },
+  {
+    "id": "765bfdcb042d5ab6572d4358",
+    "fingerprint": "b96a88535f07036f48cc8779",
+    "title": "성남금토 조성공사-버스승강장",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고 · 내용변경",
+    "base_stage": "입찰공고",
+    "date": "20261216",
+    "publication_date": "2026-12-16",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604607",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "247578000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "247577700",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 247578000 / 설계금액 247577700",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604607",
+      "bidnmKor": "성남금토 조성공사-버스승강장 ",
+      "designPrc": "247577700 ",
+      "fdmtlAmt": "247578000 ",
+      "openDtm": "2026/12/23 11:00 ",
+      "tndrbidRegDt": "20261216 "
+    },
+    "first_seen": "2026-12-16T20:27:15+09:00",
+    "observed_at": "2026-12-19T13:34:45+09:00",
+    "event_id": "e582de602e74129ac029f471",
+    "historical_import": false,
+    "change_type": "변경",
+    "sources": [
+      {
+        "id": "765bfdcb042d5ab6572d4358",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
+    "id": "23ed54a3575d3c607be27e22",
+    "fingerprint": "357d6b8635d461f8ca052ef7",
+    "title": "성남금토2 공공주택지구 환경영향평가",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고 · 내용변경",
+    "base_stage": "입찰공고",
+    "date": "20261217",
+    "publication_date": "2026-12-17",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604627",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "1402390000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "1402390000",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 1402390000 / 설계금액 1402390000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604627",
+      "bidnmKor": "성남금토2 공공주택지구 환경영향평가 ",
+      "designPrc": "1402390000 ",
+      "fdmtlAmt": "1402390000 ",
+      "openDtm": "2027/02/15 11:00 ",
+      "tndrbidRegDt": "20261217 "
+    },
+    "first_seen": "2026-12-17T14:16:00+09:00",
+    "observed_at": "2026-12-19T13:34:45+09:00",
+    "event_id": "2781a53c876f4336a8684691",
+    "historical_import": false,
+    "change_type": "변경",
+    "sources": [
+      {
+        "id": "23ed54a3575d3c607be27e22",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "3033052ef7edeedaff406372",
     "fingerprint": "596dfeb4cc53fa0fec8ed73e",
     "title": "성남금토 A2BL 아파트(국민·영구임대) 위탁관리용역(신규입주)",
@@ -100,62 +264,6 @@
     ]
   },
   {
-    "id": "23ed54a3575d3c607be27e22",
-    "fingerprint": "12bd42ce5f8e7230c6640a37",
-    "title": "성남금토2 공공주택지구 환경영향평가",
-    "service": "LH 전자조달",
-    "category": "입찰공고",
-    "stage": "입찰공고",
-    "base_stage": "입찰공고",
-    "date": "20261217",
-    "publication_date": "2026-12-17",
-    "agency": "한국토지주택공사",
-    "notice_id": "2604627",
-    "sequence": "00",
-    "amounts": [
-      {
-        "label": "기초금액",
-        "value": "1402390000",
-        "field": "fdmtlAmt"
-      },
-      {
-        "label": "설계금액",
-        "value": "1402390000",
-        "field": "designPrc"
-      }
-    ],
-    "amount": "기초금액 1402390000 / 설계금액 1402390000",
-    "url": "https://ebid.lh.or.kr/",
-    "source_detail_verified": false,
-    "areas": [
-      "금토2"
-    ],
-    "references": {},
-    "vendor": "",
-    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
-    "source_fields": {
-      "bidDegree": "00",
-      "bidNum": "2604627",
-      "bidnmKor": "성남금토2 공공주택지구 환경영향평가 ",
-      "designPrc": "1402390000 ",
-      "fdmtlAmt": "1402390000 ",
-      "openDtm": "2027/02/15 11:00 ",
-      "tndrbidRegDt": "20261217 "
-    },
-    "first_seen": "2026-12-17T14:16:00+09:00",
-    "observed_at": "2026-12-17T14:16:00+09:00",
-    "event_id": "e0349076834e4390f3d17f47",
-    "historical_import": false,
-    "change_type": "신규",
-    "sources": [
-      {
-        "id": "23ed54a3575d3c607be27e22",
-        "service": "LH 전자조달",
-        "url": "https://ebid.lh.or.kr/"
-      }
-    ]
-  },
-  {
     "id": "c0d31b807d7a54acd1da8ef3",
     "fingerprint": "12f81852d503a8ba3037c77f",
     "title": "성남금토2 공공주택지구 재해영향평가 용역",
@@ -212,62 +320,6 @@
     "sources": [
       {
         "id": "c0d31b807d7a54acd1da8ef3",
-        "service": "LH 전자조달",
-        "url": "https://ebid.lh.or.kr/"
-      }
-    ]
-  },
-  {
-    "id": "765bfdcb042d5ab6572d4358",
-    "fingerprint": "9816b1cc20b79e8eb47e5b52",
-    "title": "성남금토 조성공사-버스승강장",
-    "service": "LH 전자조달",
-    "category": "입찰공고",
-    "stage": "입찰공고",
-    "base_stage": "입찰공고",
-    "date": "20261216",
-    "publication_date": "2026-12-16",
-    "agency": "한국토지주택공사",
-    "notice_id": "2604607",
-    "sequence": "00",
-    "amounts": [
-      {
-        "label": "기초금액",
-        "value": "247578000",
-        "field": "fdmtlAmt"
-      },
-      {
-        "label": "설계금액",
-        "value": "247577700",
-        "field": "designPrc"
-      }
-    ],
-    "amount": "기초금액 247578000 / 설계금액 247577700",
-    "url": "https://ebid.lh.or.kr/",
-    "source_detail_verified": false,
-    "areas": [
-      "지역미분류"
-    ],
-    "references": {},
-    "vendor": "",
-    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
-    "source_fields": {
-      "bidDegree": "00",
-      "bidNum": "2604607",
-      "bidnmKor": "성남금토 조성공사-버스승강장 ",
-      "designPrc": "247577700 ",
-      "fdmtlAmt": "247578000 ",
-      "openDtm": "2026/12/23 11:00 ",
-      "tndrbidRegDt": "20261216 "
-    },
-    "first_seen": "2026-12-16T20:27:15+09:00",
-    "observed_at": "2026-12-16T20:27:15+09:00",
-    "event_id": "4fd32e33f7a31bf01186bb6e",
-    "historical_import": false,
-    "change_type": "신규",
-    "sources": [
-      {
-        "id": "765bfdcb042d5ab6572d4358",
         "service": "LH 전자조달",
         "url": "https://ebid.lh.or.kr/"
       }
