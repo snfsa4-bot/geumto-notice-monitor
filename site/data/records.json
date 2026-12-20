@@ -1,5 +1,61 @@
 [
   {
+    "id": "23ed54a3575d3c607be27e22",
+    "fingerprint": "12bd42ce5f8e7230c6640a37",
+    "title": "성남금토2 공공주택지구 환경영향평가",
+    "service": "LH 전자조달",
+    "category": "입찰공고",
+    "stage": "입찰공고 · 내용변경",
+    "base_stage": "입찰공고",
+    "date": "20261217",
+    "publication_date": "2026-12-17",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604627",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "1402390000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "1402390000",
+        "field": "designPrc"
+      }
+    ],
+    "amount": "기초금액 1402390000 / 설계금액 1402390000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604627",
+      "bidnmKor": "성남금토2 공공주택지구 환경영향평가 ",
+      "designPrc": "1402390000 ",
+      "fdmtlAmt": "1402390000 ",
+      "openDtm": "2027/02/15 11:00 ",
+      "tndrbidRegDt": "20261217 "
+    },
+    "first_seen": "2026-12-17T14:16:00+09:00",
+    "observed_at": "2026-12-20T13:22:33+09:00",
+    "event_id": "e0349076834e4390f3d17f47",
+    "historical_import": false,
+    "change_type": "변경",
+    "sources": [
+      {
+        "id": "23ed54a3575d3c607be27e22",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "eee7d76d6d4d46653ba57920",
     "fingerprint": "b5b24a1f41c7b65356d8a760",
     "title": "성남금토2 공공주택지구 교통영향평가 용역",
@@ -102,62 +158,6 @@
     "sources": [
       {
         "id": "765bfdcb042d5ab6572d4358",
-        "service": "LH 전자조달",
-        "url": "https://ebid.lh.or.kr/"
-      }
-    ]
-  },
-  {
-    "id": "23ed54a3575d3c607be27e22",
-    "fingerprint": "357d6b8635d461f8ca052ef7",
-    "title": "성남금토2 공공주택지구 환경영향평가",
-    "service": "LH 전자조달",
-    "category": "입찰공고",
-    "stage": "입찰공고 · 내용변경",
-    "base_stage": "입찰공고",
-    "date": "20261217",
-    "publication_date": "2026-12-17",
-    "agency": "한국토지주택공사",
-    "notice_id": "2604627",
-    "sequence": "00",
-    "amounts": [
-      {
-        "label": "기초금액",
-        "value": "1402390000",
-        "field": "fdmtlAmt"
-      },
-      {
-        "label": "설계금액",
-        "value": "1402390000",
-        "field": "designPrc"
-      }
-    ],
-    "amount": "기초금액 1402390000 / 설계금액 1402390000",
-    "url": "https://ebid.lh.or.kr/",
-    "source_detail_verified": false,
-    "areas": [
-      "금토2"
-    ],
-    "references": {},
-    "vendor": "",
-    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
-    "source_fields": {
-      "bidDegree": "00",
-      "bidNum": "2604627",
-      "bidnmKor": "성남금토2 공공주택지구 환경영향평가 ",
-      "designPrc": "1402390000 ",
-      "fdmtlAmt": "1402390000 ",
-      "openDtm": "2027/02/15 11:00 ",
-      "tndrbidRegDt": "20261217 "
-    },
-    "first_seen": "2026-12-17T14:16:00+09:00",
-    "observed_at": "2026-12-19T13:34:45+09:00",
-    "event_id": "2781a53c876f4336a8684691",
-    "historical_import": false,
-    "change_type": "변경",
-    "sources": [
-      {
-        "id": "23ed54a3575d3c607be27e22",
         "service": "LH 전자조달",
         "url": "https://ebid.lh.or.kr/"
       }
