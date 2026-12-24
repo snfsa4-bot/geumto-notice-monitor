@@ -1,5 +1,68 @@
 [
   {
+    "id": "650a484f89c650bb534ef4bd",
+    "fingerprint": "b5cf0df73e3106378e14958e",
+    "title": "성남금토 조성공사-버스승강장",
+    "service": "LH 전자조달",
+    "category": "개찰결과",
+    "stage": "개찰결과",
+    "base_stage": "개찰결과",
+    "date": "2026/12/23 11:00",
+    "publication_date": "2026-12-23",
+    "agency": "한국토지주택공사",
+    "notice_id": "2604607",
+    "sequence": "00",
+    "amounts": [
+      {
+        "label": "기초금액",
+        "value": "247578000",
+        "field": "fdmtlAmt"
+      },
+      {
+        "label": "설계금액",
+        "value": "247577700",
+        "field": "designPrc"
+      },
+      {
+        "label": "예정가격",
+        "value": "249540000",
+        "field": "expectPrc"
+      }
+    ],
+    "amount": "기초금액 247578000 / 설계금액 247577700 / 예정가격 249540000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidDegree": "00",
+      "bidNum": "2604607",
+      "bidnmKor": "성남금토 조성공사-버스승강장 ",
+      "designPrc": "247577700 ",
+      "expectPrc": "249540000 ",
+      "fdmtlAmt": "247578000 ",
+      "openDtm": "2026/12/23 11:00 "
+    },
+    "opening_note": "개찰 결과는 최종 낙찰·계약체결을 의미하지 않습니다",
+    "bidder_rows": 117,
+    "first_seen": "2026-12-24T14:31:21+09:00",
+    "observed_at": "2026-12-24T14:31:21+09:00",
+    "event_id": "d3cb0864291f2abae6cebdc9",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "650a484f89c650bb534ef4bd",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "8ec01d233bf6baf8ecdb4ec7",
     "fingerprint": "2ef4d971c6917f90df9b8a07",
     "title": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
