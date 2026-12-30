@@ -1,5 +1,172 @@
 [
   {
+    "id": "b957c45cf1edcdf68f4d683e",
+    "fingerprint": "b583e515adcdbfa2337d2421",
+    "title": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
+    "service": "나라장터",
+    "category": "입찰공고 · 물품",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "2026-12-29 16:19:33",
+    "publication_date": "2026-12-29",
+    "agency": "조달청 서울지방조달청",
+    "notice_id": "R26BK01928143",
+    "sequence": "000",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "253071490",
+        "field": "asignBdgtAmt"
+      },
+      {
+        "label": "추정가격",
+        "value": "228050000",
+        "field": "presmptPrce"
+      }
+    ],
+    "amount": "배정예산 253071490 / 추정가격 228050000",
+    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928143&bidPbancOrd=000",
+    "source_detail_verified": true,
+    "areas": [
+      "기반시설"
+    ],
+    "references": {
+      "bidNtceNo": "R26BK01928143",
+      "bfSpecRgstNo": "R26BD00315797"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "253071490",
+      "bfSpecRgstNo": "R26BD00315797",
+      "bidNtceDt": "2026-12-29 16:19:33",
+      "bidNtceNm": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
+      "bidNtceNo": "R26BK01928143",
+      "bidNtceOrd": "000",
+      "opengDt": "2027-01-06 11:00:00",
+      "presmptPrce": "228050000",
+      "rgstDt": "2026-12-29 16:19:33"
+    },
+    "first_seen": "2026-12-30T14:40:21+09:00",
+    "observed_at": "2026-12-30T14:40:21+09:00",
+    "event_id": "82cdc644047222c28d806738",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "b957c45cf1edcdf68f4d683e",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01928143&bidPbancOrd=000"
+      }
+    ]
+  },
+  {
+    "id": "87334a354891eec056e1f9c6",
+    "fingerprint": "4bba6cc5718e9c443646c7d8",
+    "title": "금토동 건축유산 부재보관창고 이전 설치 공사",
+    "service": "나라장터",
+    "category": "계약 · 공사",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "2026-12-29",
+    "publication_date": "2026-12-29",
+    "agency": "경기도 성남시",
+    "notice_id": "R26TE21578630",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "총계약금액",
+        "value": "46167000",
+        "field": "totCntrctAmt"
+      },
+      {
+        "label": "금차계약금액",
+        "value": "46167000",
+        "field": "thtmCntrctAmt"
+      }
+    ],
+    "amount": "총계약금액 46167000 / 금차계약금액 46167000",
+    "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02500427&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y",
+    "source_detail_verified": true,
+    "areas": [
+      "지역미분류"
+    ],
+    "references": {
+      "ntceNo": "R26BK01851907",
+      "cntrctRefNo": "R26TA0250042701"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "cnstwkNm": "금토동 건축유산 부재보관창고 이전 설치 공사",
+      "cntrctCnclsDate": "2026-12-29",
+      "rgstDt": "2026-12-29 15:43:01",
+      "thtmCntrctAmt": "46167000",
+      "totCntrctAmt": "46167000",
+      "untyCntrctNo": "R26TE21578630"
+    },
+    "first_seen": "2026-12-30T14:40:21+09:00",
+    "observed_at": "2026-12-30T14:40:21+09:00",
+    "event_id": "7f6268756f4d0730ab846ad7",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "87334a354891eec056e1f9c6",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02500427&ctrtChgOrd=01&prcmBsneSeCd=조070004&srchName=ctrtCrst&openUrl=Y"
+      }
+    ]
+  },
+  {
+    "id": "8a72e004ed8e0513e15ddd81",
+    "fingerprint": "f6d381260bb79524f6527dae",
+    "title": "성남금토2 공공주택지구 지형측량(무인비행장치)용역",
+    "service": "LH 전자조달",
+    "category": "계약",
+    "stage": "계약",
+    "base_stage": "계약",
+    "date": "20261229",
+    "publication_date": "2026-12-29",
+    "agency": "공공택지사업처 공공택지설계팀",
+    "notice_id": "2603962",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "계약금액",
+        "value": "38808000",
+        "field": "ctrctAmt"
+      }
+    ],
+    "amount": "계약금액 38808000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "주식회사 아이지온",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "bidNum": "2603962",
+      "ctrctAmt": "38808000 ",
+      "ctrctCntrctgDt": "20261229 ",
+      "ctrctNm": "성남금토2 공공주택지구 지형측량(무인비행장치)용역 "
+    },
+    "first_seen": "2026-12-30T14:40:21+09:00",
+    "observed_at": "2026-12-30T14:40:21+09:00",
+    "event_id": "90300baee116706499288332",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "8a72e004ed8e0513e15ddd81",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "03b77f56615ece5618362bb7",
     "fingerprint": "8e4cc72ed8f4c7697a9628f3",
     "title": "성남금토 공공주택지구 지구외 기반시설 설치공사 시공단계 VE용역",
