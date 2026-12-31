@@ -1,5 +1,66 @@
 [
   {
+    "id": "7cad6781ca021ee1ae608f97",
+    "fingerprint": "a16dba6526a47537e3dc22dc",
+    "title": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
+    "service": "나라장터",
+    "category": "입찰공고 · 물품",
+    "stage": "입찰공고",
+    "base_stage": "입찰공고",
+    "date": "2026-12-31 10:28:27",
+    "publication_date": "2026-12-31",
+    "agency": "조달청 서울지방조달청",
+    "notice_id": "R26BK01931424",
+    "sequence": "000",
+    "amounts": [
+      {
+        "label": "배정예산",
+        "value": "375533000",
+        "field": "asignBdgtAmt"
+      },
+      {
+        "label": "추정가격",
+        "value": "341393636",
+        "field": "presmptPrce"
+      }
+    ],
+    "amount": "배정예산 375533000 / 추정가격 341393636",
+    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931424&bidPbancOrd=000",
+    "source_detail_verified": true,
+    "areas": [
+      "A-4BL"
+    ],
+    "references": {
+      "bidNtceNo": "R26BK01931424",
+      "bfSpecRgstNo": "R26BD00309526"
+    },
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "asignBdgtAmt": "375533000",
+      "bfSpecRgstNo": "R26BD00309526",
+      "bidNtceDt": "2026-12-31 10:28:27",
+      "bidNtceNm": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
+      "bidNtceNo": "R26BK01931424",
+      "bidNtceOrd": "000",
+      "opengDt": "2027-01-06 11:00:00",
+      "presmptPrce": "341393636",
+      "rgstDt": "2026-12-31 10:28:27"
+    },
+    "first_seen": "2026-12-31T14:41:48+09:00",
+    "observed_at": "2026-12-31T14:41:48+09:00",
+    "event_id": "191624069384fd4a45c59eac",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "7cad6781ca021ee1ae608f97",
+        "service": "나라장터",
+        "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931424&bidPbancOrd=000"
+      }
+    ]
+  },
+  {
     "id": "b957c45cf1edcdf68f4d683e",
     "fingerprint": "b583e515adcdbfa2337d2421",
     "title": "성남금토 스마트도시 정보통신공사-버스정보안내단말기",
