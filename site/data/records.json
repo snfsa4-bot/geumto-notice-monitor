@@ -1,5 +1,67 @@
 [
   {
+    "id": "a8944ff6596bdcb164b0eabf",
+    "fingerprint": "57db2f28bc39f017622ae37e",
+    "title": "성남금토2 공공주택지구 교통영향평가 용역",
+    "service": "LH 전자조달",
+    "category": "발주계획",
+    "stage": "발주계획",
+    "base_stage": "발주계획",
+    "date": "20261218",
+    "publication_date": "2026-12-18",
+    "agency": "선교통환경처",
+    "notice_id": "",
+    "sequence": "",
+    "amounts": [
+      {
+        "label": "설계금액",
+        "value": "602309000",
+        "field": "odrplanDesignAmt"
+      },
+      {
+        "label": "지급자재금액",
+        "value": "0",
+        "field": "odrplanPayrrsAmt"
+      },
+      {
+        "label": "합계금액",
+        "value": "602309000",
+        "field": "cstrtnSumAmt"
+      }
+    ],
+    "amount": "설계금액 602309000 / 지급자재금액 0 / 합계금액 602309000",
+    "url": "https://ebid.lh.or.kr/",
+    "source_detail_verified": false,
+    "areas": [
+      "금토2"
+    ],
+    "references": {},
+    "vendor": "",
+    "evidence": "제목 또는 사업·현장 필드에서 성남금토 연관성 확인",
+    "source_fields": {
+      "aprvlDt": "20261218 ",
+      "bsnsNm": "성남금토2 공공주택지구 교통영향평가 용역 ",
+      "cstrtnSumAmt": "602309000 ",
+      "odrplanDesignAmt": "602309000 ",
+      "odrplanPayrrsAmt": "0 ",
+      "orderExpectMonth": "01 ",
+      "orderExpectYr": "2027 "
+    },
+    "source_identity": "a8944ff6596bdcb164b0eabf",
+    "first_seen": "2027-01-01T15:00:24+09:00",
+    "observed_at": "2027-01-01T15:00:24+09:00",
+    "event_id": "c732613be3d4fd9e9beb37b3",
+    "historical_import": false,
+    "change_type": "신규",
+    "sources": [
+      {
+        "id": "a8944ff6596bdcb164b0eabf",
+        "service": "LH 전자조달",
+        "url": "https://ebid.lh.or.kr/"
+      }
+    ]
+  },
+  {
     "id": "7cad6781ca021ee1ae608f97",
     "fingerprint": "a16dba6526a47537e3dc22dc",
     "title": "성남금토 A-4BL 아파트 소방시설공사 2공구 자동식소화기 제작 및 설치",
